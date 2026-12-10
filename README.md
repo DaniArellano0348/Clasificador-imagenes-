@@ -1,3 +1,4 @@
+
 # Clasificador-imagenes-
 
 # Clasificador de Imágenes con Redes Neuronales (Proyecto 3er Parcial)
@@ -27,6 +28,7 @@ El modelo entrenó muy rápido y convergió de manera óptima.
 ### Matriz de Confusión
 La matriz de confusión en el conjunto de validación (20% de los datos) demuestra que no hubo equivocaciones ni falsas clasificaciones entre los objetos:
 
+<img width="547" height="435" alt="Grafica_exactitud" src="https://github.com/user-attachments/assets/0d270d43-8220-43a2-bb5c-c3820a7bd21f" />
 
 ## 📸 Pruebas con Imágenes Nuevas
 Se evaluó el modelo con 5 fotografías completamente nuevas (que no pertenecían al dataset original) para comprobar su efectividad, logrando identificar exitosamente los objetos con un alto porcentaje de confianza.
